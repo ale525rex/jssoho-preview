@@ -30,6 +30,8 @@
   .sub{font-size:14px;margin-top:6px;max-width:60ch}
   .en{color:#8a8a90;font-size:12px}
   .ph{background:var(--paper);border:1px dashed #d5d5d8;display:flex;align-items:center;justify-content:center;color:#9a9a9f;font-size:12px;text-align:center;padding:12px}
+  .ph.has-img{border:0;padding:0;overflow:hidden}
+  .ph-img{width:100%;height:100%;object-fit:cover;display:block}
   .btn{display:inline-block;padding:12px 26px;font-size:13px;letter-spacing:.05em;border:1px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer;transition:all .2s}
   .btn:hover{background:var(--ink);color:#fff}
   .btn.solid{background:var(--ink);color:#fff}
@@ -130,7 +132,7 @@
     <button data-p="journal">丝绸志</button>
     <button data-p="contact">联系</button>
   </nav>
-  <span class="hint">文案 = 丰富版（已验证）· 图片为占位框</span>
+  <span class="hint">文案 = 丰富版（已验证）· 图片来自官网 jssoho.com</span>
   <button class="btn" style="padding:6px 14px;font-size:12px" onclick="document.getElementById('verify').classList.add('on')">验证报告</button>
 </div></div>
 
@@ -149,7 +151,7 @@
       <p class="en" style="margin-top:8px">A thousand years of silk, woven in one city.</p>
       <div class="cta"><a class="btn solid">选购</a><a class="btn">企业定制询价</a></div>
     </div>
-    <div class="ph imgbox">主视觉图位：织机 / 丝线 / 成品三联<br>竖幅 3:4，暖调，避免纯白背景</div>
+    <div class="ph imgbox has-img"><img class="ph-img" src="images/hero.webp" alt="SOHOSILK 真丝方巾 · 骏马图案"></div>
   </div></div>
 
   <div class="trust"><div class="wrap">
@@ -161,11 +163,11 @@
     <p class="sub">这里是车间，不是展厅。能寄的都在这里；不在清单上的，可以按单做。</p>
     <div class="grid3" style="margin-top:24px">
       <div class="cat-card"><div class="ph">丝线图位：金双鹿真丝丝线，证书缩略图</div><div class="body"><h3>金双鹿丝线</h3><p>一缕丝，一匹绸的开始。<br><span class="en">Every bolt begins with a thread.</span></p></div></div>
-      <div class="cat-card"><div class="ph">丝巾图位：日光下折叠成花</div><div class="body"><h3>丝巾与披肩</h3><p>手工卷边的方巾，可以穿很多年。<br><span class="en">Hand-rolled squares, worn for years.</span></p></div></div>
-      <div class="cat-card"><div class="ph">家纺图位：手抚缎面</div><div class="body"><h3>真丝家纺</h3><p>枕套到被子，睡眠里能摸到的那部分。<br><span class="en">Pillowcase to duvet — the part of sleep you can touch.</span></p></div></div>
-      <div class="cat-card"><div class="ph">服饰图位：日常场景</div><div class="body"><h3>真丝服饰</h3><p>防晒、亲肤、不张扬，三样都不冲突。<br><span class="en">Sun-safe, skin-kind, quietly understated.</span></p></div></div>
-      <div class="cat-card"><div class="ph">礼盒图位：开箱视角</div><div class="body"><h3>节日礼盒</h3><p>把南京装进盒子，寄出去。<br><span class="en">Put Nanjing in a box, and send it far.</span></p></div></div>
-      <div class="cat-card"><div class="ph">云锦图位：木机金线特写</div><div class="body"><h3>南京云锦 <span class="tag">技艺卡</span></h3><p>金线穿织，寸锦寸金；这门非遗织造技艺，在我们织机上。<br><span class="en">Gold-threaded, an inch at a time.</span></p></div></div>
+      <div class="cat-card"><div class="ph has-img"><img class="ph-img" src="images/scarf-yunjin.jpg" alt="真丝方巾 · 骏马缰绳图案"></div><div class="body"><h3>丝巾与披肩</h3><p>手工卷边的方巾，可以穿很多年。<br><span class="en">Hand-rolled squares, worn for years.</span></p></div></div>
+      <div class="cat-card"><div class="ph">家纺图位：待补真丝床品图（官网暂无）</div><div class="body"><h3>真丝家纺</h3><p>枕套到被子，睡眠里能摸到的那部分。<br><span class="en">Pillowcase to duvet — the part of sleep you can touch.</span></p></div></div>
+      <div class="cat-card"><div class="ph">服饰图位：待补真丝服饰图（官网暂无）</div><div class="body"><h3>真丝服饰</h3><p>防晒、亲肤、不张扬，三样都不冲突。<br><span class="en">Sun-safe, skin-kind, quietly understated.</span></p></div></div>
+      <div class="cat-card"><div class="ph has-img"><img class="ph-img" src="images/gift-ruyi.webp" alt="祥瑞礼序 · 红木瓷器文化礼盒"></div><div class="body"><h3>节日礼盒</h3><p>把南京装进盒子，寄出去。<br><span class="en">Put Nanjing in a box, and send it far.</span></p></div></div>
+      <div class="cat-card"><div class="ph">云锦图位：待补云锦织造图（产品未上架）</div><div class="body"><h3>南京云锦 <span class="tag">技艺卡</span></h3><p>金线穿织，寸锦寸金；这门非遗织造技艺，在我们织机上。<br><span class="en">Gold-threaded, an inch at a time.</span></p></div></div>
     </div>
     <p class="note">云锦技艺产品补齐后，统一挂在"传承云锦织造技艺"之下。</p>
   </div></div>
@@ -176,16 +178,16 @@
       <p>丝绸走过陆上与海上丝绸之路，把中国送到世界面前。江苏是产丝大省，明清江宁织造总领三织造，郑和的宝船造于南京龙江；南京，四大古都之一，是这片水土上丝脉最深的地方。1979 年改革开放头一年，江苏丝绸总公司在南京成立，是今天公司的前身；老字号"金双鹿"是我们真丝丝线的商标——一匹绸，从一缕丝开始。云锦是南京织机上织出的非遗织造技艺，今天，我们传承这门技艺，织可以过日子的真丝，寄往世界。</p>
       <p class="en">Silk carried China to the world by land and by sea. Jiangsu is one of the country's great silk provinces; in Ming-Qing the Jiangning Weaving Office presided over the three weaving houses, and Zheng He's treasure ships were built at Nanjing's Longjiang. In 1979 the Jiangsu Silk General Corporation was founded in this city — the predecessor of today's company. Jinshuanglu, our time-honored mark, is a trademark for genuine silk yarn: every bolt begins with a thread. And yunjin, the intangible-heritage weave of Nanjing, is a craft we carry forward on the same looms.</p>
     </div>
-    <div class="ph" style="height:320px">品牌图集 / 视频位：老织机、验色台、留样柜</div>
+    <div class="ph has-img" style="height:320px"><img class="ph-img" src="images/scarf-shanhe.jpg" alt="真丝方巾 · 马车与骏马图案"></div>
   </div></div>
 
   <div class="sec"><div class="wrap">
     <h2 class="sec-h serif">织出来的，先给你看的</h2>
     <div class="grid4" style="margin-top:24px">
-      <div class="card"><div class="ph">商品图：方巾</div><div class="body"><div class="name">经典方巾 90cm · 100% 桑蚕丝</div><div class="tl">手工卷边，色牢不掉</div><span class="gift">送礼 · 长辈</span><div class="price">¥ ———</div></div></div>
-      <div class="card"><div class="ph">商品图：枕套礼盒</div><div class="body"><div class="name">真丝枕套 + 眼罩 礼盒</div><div class="tl">6A 双宫，批次编号，留样可查</div><span class="gift">送礼 · 伴侣</span><div class="price">¥ ———</div></div></div>
-      <div class="card"><div class="ph">商品图：蚕丝被</div><div class="body"><div class="name">桑蚕丝被 · 春秋款</div><div class="tl">可溯源批次，礼盒可选</div><span class="gift">给父母</span><div class="price">¥ ———</div></div></div>
-      <div class="card"><div class="ph">商品图：企业礼盒</div><div class="body"><div class="name">企业定制礼盒（OEM）</div><div class="tl">7 天出设计稿与礼盒样</div><span class="gift">企业 · 节日</span><div class="price">询价</div></div></div>
+      <div class="card"><div class="ph has-img"><img class="ph-img" src="images/scarf-yaxu.jpg" alt="经典方巾 90cm"></div><div class="body"><div class="name">经典方巾 90cm · 100% 桑蚕丝</div><div class="tl">手工卷边，色牢不掉</div><span class="gift">送礼 · 长辈</span><div class="price">¥ ———</div></div></div>
+      <div class="card"><div class="ph">商品图：待补真丝床品图</div><div class="body"><div class="name">真丝枕套 + 眼罩 礼盒</div><div class="tl">6A 双宫，批次编号，留样可查</div><span class="gift">送礼 · 伴侣</span><div class="price">¥ ———</div></div></div>
+      <div class="card"><div class="ph">商品图：待补蚕丝被图</div><div class="body"><div class="name">桑蚕丝被 · 春秋款</div><div class="tl">可溯源批次，礼盒可选</div><span class="gift">给父母</span><div class="price">¥ ———</div></div></div>
+      <div class="card"><div class="ph has-img"><img class="ph-img" src="images/gift-chijin.webp" style="object-position:left center" alt="赤锦驰祥 · 企业定制礼盒"></div><div class="body"><div class="name">企业定制礼盒（OEM）</div><div class="tl">7 天出设计稿与礼盒样</div><span class="gift">企业 · 节日</span><div class="price">询价</div></div></div>
     </div>
   </div></div>
 
@@ -345,7 +347,7 @@
 <!-- ================= 产品页 ================= -->
 <div class="page" id="p-pdp">
   <div class="sec"><div class="wrap grid2">
-    <div class="ph" style="height:420px">商品主图位：方巾平铺 + 细节（卷边、缎面光泽）</div>
+    <div class="ph has-img" style="height:420px"><img class="ph-img" src="images/scarf-paisley.jpg" alt="苏豪经典方巾 90cm · 佩斯利星穹"></div>
     <div>
       <h1 class="sec-h serif" style="font-size:26px">苏豪 经典方巾 90cm｜100% 桑蚕丝</h1>
       <p class="sub" style="margin-top:10px">一尺见长的桑蚕丝，边口手工卷边，四季百搭。</p>
@@ -400,12 +402,12 @@
     <p class="en">The Silk Journal: this city's silk thread and its weaving craft. One thing at a time, written to be clear.</p>
   </div></div>
   <div class="sec alt"><div class="wrap grid3">
-    <div class="cat-card"><div class="ph">题图位：龙江宝船遗址</div><div class="body"><h3>郑和的宝船，和南京这一程海上丝绸之路</h3><p>宝船造在龙江。从船坞到南洋，这条海上丝路里，南京是重要一站。</p></div></div>
-    <div class="cat-card"><div class="ph">题图位：江宁织造 / 红楼梦</div><div class="body"><h3>江宁织造与《红楼梦》：锦缎的家底</h3><p>江宁织造驻过这座城，曹家几代主政；书里的锦缎华服，背后是一段织造。</p></div></div>
-    <div class="cat-card"><div class="ph">题图位：云锦木机</div><div class="body"><h3>云锦：寸锦寸金的手艺</h3><p>写"传承云锦织造技艺"：手工木机、金线穿织，以及我们如何承织。</p></div></div>
-    <div class="cat-card"><div class="ph">题图位：蚕丝被原料</div><div class="body"><h3>一条蚕丝被的钱花在哪儿：6A 双宫与普通丝的区别</h3><p>钱花在原料等级与留样上：6A 双宫是什么，为什么耐洗耐用。</p></div></div>
-    <div class="cat-card"><div class="ph">题图位：丝巾特写</div><div class="body"><h3>丝巾会泛黄：三个原因，两种处理</h3><p>光照、汗渍、存放。能救的怎么救，救不了的换一条——以及怎么让它别再发生。</p></div></div>
-    <div class="cat-card"><div class="ph">题图位：织机细节</div><div class="body"><h3>OEM 客户最常问的九个问题</h3><p>起订量、交期、寄样、检测，逐条答。B2B 询盘先看这篇。</p></div></div>
+    <div class="cat-card"><div class="ph">题图位：龙江宝船遗址（待补图）</div><div class="body"><h3>郑和的宝船，和南京这一程海上丝绸之路</h3><p>宝船造在龙江。从船坞到南洋，这条海上丝路里，南京是重要一站。</p></div></div>
+    <div class="cat-card"><div class="ph has-img"><img class="ph-img" src="images/gift-ruyi.webp" alt="祥瑞礼序 · 红木瓷器文化礼盒"></div><div class="body"><h3>江宁织造与《红楼梦》：锦缎的家底</h3><p>江宁织造驻过这座城，曹家几代主政；书里的锦缎华服，背后是一段织造。</p></div></div>
+    <div class="cat-card"><div class="ph">题图位：云锦木机（待补图）</div><div class="body"><h3>云锦：寸锦寸金的手艺</h3><p>写"传承云锦织造技艺"：手工木机、金线穿织，以及我们如何承织。</p></div></div>
+    <div class="cat-card"><div class="ph">题图位：蚕丝被原料（待补图）</div><div class="body"><h3>一条蚕丝被的钱花在哪儿：6A 双宫与普通丝的区别</h3><p>钱花在原料等级与留样上：6A 双宫是什么，为什么耐洗耐用。</p></div></div>
+    <div class="cat-card"><div class="ph has-img"><img class="ph-img" src="images/scarf-huaguang.jpg" alt="真丝方巾 · 木马旋转图案"></div><div class="body"><h3>丝巾会泛黄：三个原因，两种处理</h3><p>光照、汗渍、存放。能救的怎么救，救不了的换一条——以及怎么让它别再发生。</p></div></div>
+    <div class="cat-card"><div class="ph">题图位：织机细节（待补图）</div><div class="body"><h3>OEM 客户最常问的九个问题</h3><p>起订量、交期、寄样、检测，逐条答。B2B 询盘先看这篇。</p></div></div>
   </div></div>
 </div>
 
